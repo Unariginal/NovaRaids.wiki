@@ -9,4 +9,4 @@
 ### ├── [Categories.json](https://github.com/Unariginal/NovaRaids/wiki/Categories.json)
 ### ├── [Bossbars.json](https://github.com/Unariginal/NovaRaids/wiki/Bossbars.json)
 ### └── Bosses
-###     └── [Your_Boss.json](https://github.com/Unariginal/NovaRaids/wiki/Your_Boss.json)
+     └── [Your_Boss.json](https://github.com/Unariginal/NovaRaids/wiki/Your_Boss.json)

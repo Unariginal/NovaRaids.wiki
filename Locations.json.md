@@ -1,0 +1,23 @@
+## Default File
+```json
+{
+  "center_location": {
+    "x_pos": 0.0,
+    "y_pos": 100.0,
+    "z_pos": 0.0,
+    "world": "minecraft:overworld"
+  },
+  "left_location": {
+    "x_pos": 10.0,
+    "y_pos": 100.0,
+    "z_pos": 0.0,
+    "world": "minecraft:overworld"
+  },
+  "right_location": {
+    "x_pos": -10.0,
+    "y_pos": 100.0,
+    "z_pos": 0.0,
+    "world": "minecraft:overworld"
+  }
+}
+```

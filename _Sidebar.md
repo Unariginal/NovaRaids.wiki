@@ -6,3 +6,4 @@
 - ### [Locations.json](https://github.com/Unariginal/NovaRaids/wiki/Locations.json)
 - ### [Rewards.json](https://github.com/Unariginal/NovaRaids/wiki/Rewards.json)
 - ### [Reward_Pools.json](https://github.com/Unariginal/NovaRaids/wiki/Reward_Pools.json)
+- ### [Categories.json](https://github.com/Unariginal/NovaRaids/wiki/Categories.json)

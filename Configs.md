@@ -1,0 +1,58 @@
+# Config.json
+## Default Config File
+```json
+{
+  "debug": false,
+  "timezone": "est",
+  "raid_settings": {
+    "raid_radius": 30,
+    "raid_pushback_radius": 5,
+    "bosses_glow": false,
+    "do_health_scaling": true,
+    "health_increase_per_player": 100,
+    "heal_party_on_challenge": false,
+    "use_queue_system": false,
+    "setup_phase_time": 30,
+    "fight_phase_time": 600,
+    "pre_catch_phase_time": 30,
+    "catch_phase_time": 180,
+    "banned_section": {
+      "banned_pokemon": [
+        "weedle",
+        "caterpie"
+      ],
+      "banned_moves": [
+        "tackle",
+        "bite"
+      ],
+      "banned_abilities": [
+        "wonderguard",
+        "healer"
+      ],
+      "banned_held_items": [
+        "cobblemon:leftovers"
+      ],
+      "banned_bag_items": [
+        "cobblemon:revive"
+      ]
+    },
+    "items": {
+      "voucher_item": "minecraft:feather",
+      "voucher_item_data": {},
+      "pass_item": "minecraft:paper",
+      "pass_item_data": {},
+      "use_raid_pokeballs": true,
+      "raid_pokeballs": {
+        "premier": {
+          "pokeball": "cobblemon:premier_ball",
+          "data": {}
+        },
+        "ultra": {
+          "pokeball": "cobblemon:ultra_ball",
+          "data": {}
+        }
+      }
+    }
+  }
+}
+```

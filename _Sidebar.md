@@ -8,5 +8,5 @@
 ### ├── [Reward_Pools.json](https://github.com/Unariginal/NovaRaids/wiki/Reward_Pools.json)
 ### ├── [Categories.json](https://github.com/Unariginal/NovaRaids/wiki/Categories.json)
 ### ├── [Bossbars.json](https://github.com/Unariginal/NovaRaids/wiki/Bossbars.json)
-### └── Bosses
-     └── [Your_Boss.json](https://github.com/Unariginal/NovaRaids/wiki/Your_Boss.json)
+### └── Bosses  
+└── [Your_Boss.json](https://github.com/Unariginal/NovaRaids/wiki/Your_Boss.json)

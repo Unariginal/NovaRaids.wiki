@@ -7,3 +7,4 @@
 - ### [Rewards.json](https://github.com/Unariginal/NovaRaids/wiki/Rewards.json)
 - ### [Reward_Pools.json](https://github.com/Unariginal/NovaRaids/wiki/Reward_Pools.json)
 - ### [Categories.json](https://github.com/Unariginal/NovaRaids/wiki/Categories.json)
+- ### [Bossbars.json](https://github.com/Unariginal/NovaRaids/wiki/Bossbars.json)

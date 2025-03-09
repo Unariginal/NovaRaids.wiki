@@ -1,5 +1,5 @@
 # Config.json
-## Default Config File
+## Default File
 ```json
 {
   "debug": false,

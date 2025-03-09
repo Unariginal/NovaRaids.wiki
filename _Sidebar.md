@@ -1,6 +1,6 @@
 # [Home](https://github.com/Unariginal/NovaRaids/wiki)
 # [Commands](https://github.com/Unariginal/NovaRaids/wiki/Commands)
-# Configs
+# Config Files
 - ### [Config.json](https://github.com/Unariginal/NovaRaids/wiki/Config.json)
 - ### [Messages.json](https://github.com/Unariginal/NovaRaids/wiki/Messages.json)
 - ### [Locations.json](https://github.com/Unariginal/NovaRaids/wiki/Locations.json)

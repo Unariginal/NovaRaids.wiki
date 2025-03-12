@@ -1,4 +1,5 @@
 # [Home](https://github.com/Unariginal/NovaRaids/wiki)
+# [How It Works](https://github.com/Unariginal/NovaRaids/wiki/How-It-Works)
 # [Commands](https://github.com/Unariginal/NovaRaids/wiki/Commands)
 # Config Files
 ### ─ [Config.json](https://github.com/Unariginal/NovaRaids/wiki/Config.json)

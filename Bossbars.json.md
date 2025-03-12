@@ -1,4 +1,4 @@
-**Please ensure that for EVERY CATEGORY you create, there is ONE bossbar for each phase associated with it.**
+**Please ensure that for EVERY CATEGORY you create, there is ONE bossbar for each phase associated with it.**  
 Either add the category name to the existing bar's "categories" list, or make new bossbars for each category, whatever you want, just make sure it's ONE to ONE.
 
 ## Default File

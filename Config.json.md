@@ -7,8 +7,6 @@
     "raid_radius": 30,
     "raid_pushback_radius": 5,
     "bosses_glow": false,
-    "do_health_scaling": true,
-    "health_increase_per_player": 100,
     "heal_party_on_challenge": false,
     "use_queue_system": false,
     "setup_phase_time": 30,
@@ -69,10 +67,6 @@
 `The pushback area around the boss.`
 - "bosses_glow": `boolean`  
 `Applies the glowing effect to bosses. (Sometimes doesn't apply for all players)`
-- "do_health_scaling": `boolean`  
-`Increase boss health by set amount per player in the raid past 1.`
-- "health_increase_per_player": `integer`  
-`The amount to increase the boss's health by per player participating in the raid. Only applies if this feature is enabled.`
 - "heal_party_on_challenge": `boolean`  
 `Toggle healing the player's party when they challenge the boss.`
 - "use_queue_system": `boolean`  

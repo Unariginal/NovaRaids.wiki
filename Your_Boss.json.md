@@ -120,3 +120,55 @@
   }
 }
 ```
+
+## Config Sections  
+**Pokemon Details**  
+- "species": `string`  
+`The species of the boss. Same format as /pokegive`
+- "level": `integer`  
+`The level of the boss. Can be over 100.`
+- "form": `string`  
+`Sets the Form ID of the boss, doesn't physically change the form.`
+- "features": `string`  
+`Sets the Features of the boss. This is what changes the form of the pokemon. Formatted the same as in /pokegive, after the species argument.`
+- "ability": `list of json objects`  
+  - "ability": `string`  
+`The possible ability.`
+  - "weight": `double`  
+`The weight of this ability when being selected.`
+- "nature": `list of json objects`  
+  - "nature": `string`  
+`The possible nature.`
+  - "weight": `double`  
+`The weight of this nature when being selected.`
+- "gender": `list of json objects`  
+  - "gender": `string`  
+`The possible gender.`
+  - "weight": `double`  
+`The weight of this gender when being selected.`
+- "shiny": `boolean`  
+`Is the boss shiny?`
+- "scale": `double`  
+`The scale of the boss.`
+- "held_item": `string`  
+`The held item of the boss.`
+- "held_item_data": `json element`  
+`The data components to be applied to the held item.`
+- "moves": `list of strings`  
+`The move set of the boss. Always put at most 4 moves here, and at least 1.`
+- "ivs": `json object`
+  - "hp": `integer`
+  - "atk": `integer`
+  - "def": `integer`
+  - "sp_atk": `integer`
+  - "sp_def": `integer`
+  - "spd": `integer`
+- "evs": `json object`
+  - "hp": `integer`
+  - "atk": `integer`
+  - "def": `integer`
+  - "sp_atk": `integer`
+  - "sp_def": `integer`
+  - "spd": `integer`
+
+*Boss Details*

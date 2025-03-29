@@ -45,3 +45,28 @@
   }
 }
 ```
+
+## Config Sections  
+- "location_name": `json object`
+  - "x_pos": `double`  
+`The X position of the boss.`
+  - "y_pos": `double`  
+`The Y position of the boss.`
+  - "z_pos": `double`  
+`The Z position of the boss.`
+  - "world": `string`  
+`The world for this raid to happen in.`
+  - "use_set_join_location": `boolean`  
+`If player should be teleported to a specific location when they join a raid.`
+  - "join_location": `json object`  
+`Please make sure this position is within the raid arena radius.`  
+    - "x_pos": `double`  
+`X position of the join location.`
+    - "y_pos": `double`  
+`Y position of the join location.`
+    - "z_pos": `double`  
+`Z position of the join location.`
+    - "yaw": `double`  
+`Body rotation (left and right) of the player, 0 to 360.`
+    - "pitch": `double`  
+`Head rotation (up and down) of the player, 0 to 360.`

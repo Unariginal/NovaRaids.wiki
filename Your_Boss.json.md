@@ -194,7 +194,7 @@
 `A possible location for this boss to spawn at. Referring to locations.json.`
   - "weight": `double`  
 `The weight of this location being selected.`
-- "rewards_override": `list of json objects`
+- "rewards_override": `list of json objects`  
 `Follows the same format as rewards in categories.json.`
 
 **Catch Settings**  

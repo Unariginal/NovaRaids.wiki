@@ -9,6 +9,7 @@
     "bosses_glow": false,
     "heal_party_on_challenge": false,
     "use_queue_system": false,
+    "run_raids_with_no_players": false,
     "setup_phase_time": 30,
     "fight_phase_time": 600,
     "pre_catch_phase_time": 30,
@@ -34,6 +35,7 @@
       ]
     },
     "items": {
+      "use_raid_vouchers": true,
       "voucher_item": "minecraft:feather",
       "voucher_item_data": {},
       "pass_item": "minecraft:paper",
@@ -71,6 +73,8 @@
 `Toggle healing the player's party when they challenge the boss.`
 - "use_queue_system": `boolean`  
 `Toggle using the queue system instead of letting multiple raids happen at the same time.`
+- "run_raids_with_no_players": `boolean`  
+`Toggles if raids will start at set times/randomly when no players are online.`
 - "setup_phase_time": `integer`  
 `Time for the setup phase in seconds.`
 - "fight_phase_time": `integer`  
@@ -82,17 +86,19 @@
 
 **Banned Section**
 - "banned_pokemon": `list of strings`  
-`List of pokemon that players can't use in a raid.`
+`List of Pokémon that players can't use in a raid.`
 - "banned_moves": `list of strings`  
-`List of moves that player's pokemon can't have in a raid.`
+`List of moves that player's Pokémon can't have in a raid.`
 - "banned_abilities": `list of strings`  
-`List of abilities that a player's Pokemon can't have in a raid.`
+`List of abilities that a player's Pokémon can't have in a raid.`
 - "banned_held_items": `list of strings`  
-`List of items that a player's Pokemon can't be holding in a raid.`
+`List of items that a player's Pokémon can't be holding in a raid.`
 - "banned_bag_items": `list of strings`  
-`List of items that can't be in a player's inventory (or right clicked, primarily) in a raid.`
+`List of items that can't be in a player's inventory (or right-clicked, primarily) in a raid.`
 
 **Items**
+- "use_raid_vouchers": `boolean`  
+`Toggles the functionality of raid vouchers.`
 - "voucher_item": `string`  
 `Item used for vouchers.`
 - "voucher_item_data": `json element`  

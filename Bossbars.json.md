@@ -54,3 +54,22 @@ _Either add the category name to the existing bar's "categories" list, or make n
   }
 }
 ```
+
+## Config Sections
+- "boss_bar_identifier": `json object`
+  - "phase": `string`  
+`The phase this boss bar will apply to. Can be "setup", "fight", "pre_catch", or "catch".`
+  - "use_overlay": `boolean`  
+`Toggle the action bar (text above the player's hotbar).`
+  - "overlay_text": `string`  
+`The text to show above the player's hotbar during this phase.`
+  - "bar_color": `string`  
+`The color of the bossbar, only default Minecraft colors are available.`
+  - "bar_style": `string`  
+`The style of the boss bar.` [Listed here](https://minecraft.wiki/w/Bossbar)
+  - "bar_text": `string`  
+`The text to show on the boss bar.`
+  - "bosses": `list of strings`  
+`List of bosses to apply this boss bar to.`
+  - "categories": `list of strings`  
+`List of categories to apply this boss bar to.`

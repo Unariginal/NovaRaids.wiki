@@ -78,6 +78,7 @@
     "category": "common",
     "random_weight": 10.0,
     "body_direction": 0.0,
+    "minimum_level": 25,
     "do_catch_phase": true,
     "locations": [
       {
@@ -171,4 +172,55 @@
   - "sp_def": `integer`
   - "spd": `integer`
 
-*Boss Details*
+**Boss Details**  
+- "display_form": `string`  
+`This is what will display where %boss.form% is present in messages.json.`
+- "base_health": `integer`  
+`The base health of the boss before per player health increase begins.`
+- "health_increase_per_player": `integer`  
+`How much health the boss should gain for each player that joins the raid.`
+- "category": `string`  
+`The category of this boss. Of the categories set in categories.json.`
+- "random_weight": `double`  
+`The weight of this boss being selected during natural raids. (random/set time raids).`
+- "body_direction": `double`  
+`The direction for the boss to face when spawning in. From 0 to 360.`
+- "minimum_level": `integer`  
+`The minimum level of player's pokemon needed in order to enter this raid.`
+- "do_catch_phase": `boolean`  
+`Should this boss have a catch phase?`
+- "locations": "list of json objects"  
+  - "location": `string`  
+`A possible location for this boss to spawn at. Referring to locations.json.`
+  - "weight": `double`  
+`The weight of this location being selected.`
+- "rewards_override": `list of json objects`
+`Follows the same format as rewards in categories.json.`
+
+**Catch Settings**  
+- "form_override": `string`  
+`The form of the catch encounter. Same as boss if empty.`
+- "features_override": `string`  
+`The features of the catch encounter. Same as boss if empty.`
+- "keep_scale": `boolean`  
+`Should the catch encounter keep the scale of the boss?`
+- "keep_held_item": `boolean`  
+`Should the catch encounter keep the held item of the boss?`
+- "randomize_ivs": `boolean`  
+`Should it randomize the ivs of the boss or keep them the same?`
+- "min_perfect_ivs": `integer`  
+`If the ivs are randomized, how many should be perfect (31)? Input 0 through 6.`
+- "keep_evs": `boolean`  
+`Should it keep the evs from the boss or reset them back to 0?`
+- "randomize_gender": `boolean`  
+`Toggle randomizing the gender of the possible genders for this pokemon.`
+- "randomize_nature": `boolean`  
+`Toggle randomizing the nature.`
+- "randomize_ability": `boolean`  
+`Toggle randomizing the ability of the possible abilities for this pokemon.`
+- "reset_moves": `boolean`  
+`Toggle resetting the moves to the default move set of this pokemon. Can be used to ensure players don't get illegal moves on this pokemon.`
+- "level_override": `integer`  
+`The level of the catch phase pokemon.`
+- "shiny_chance": `integer`  
+`The chance for this pokemon to be shiny. 1/shiny_chance.`

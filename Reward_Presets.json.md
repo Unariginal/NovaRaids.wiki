@@ -31,12 +31,7 @@
       "scale": 1.0,
       "held_item": "cobblemon:leftovers",
       "held_item_data": {},
-      "moves": [
-        "bite",
-        "tackle",
-        "endure",
-        "doubleedge"
-      ],
+      "moves": ["bite", "tackle", "endure", "doubleedge"],
       "ivs": {
         "hp": 0,
         "atk": 0,

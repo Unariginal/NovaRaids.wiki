@@ -20,19 +20,24 @@
 **Permission:**  `novaraids.leave`  
 **Usage:**  `/raid leave`  
 **Description:**  
-`Leaves any raids you're participating in.`
+`Leave any raids you're participating in.`
 
 ## Queue
 **Permission:**  `novaraids.queue`  
 **Usage:**  `/raid queue`  
 **Description:**  
-`If raid queuing is enabled, opens a GUI that shows all queued raids.`
+`If raid queuing is enabled, it opens a GUI that shows all queued raids.`
 
 ## Check Banned
 **Permission:**  `novaraids.checkbanned`  
-**Usage:**  `/raid checkbanned`  
+**Usage:**  
+```
+/raid checkbanned global
+/raid checkbanned category <category>
+/raid checkbanned boss <boss>
+```  
 **Description:**  
-`Opens a GUI that displays which Items/Pokemon/Moves/Abilities are banned from Raids. Specified in config.json.`
+`Opens a GUI that displays which Items/Pokemon/Moves/Abilities are banned from Raids. Specified in various config files.`
 
 # Admin Commands
 ## Reload
@@ -64,11 +69,13 @@ If queued raids are enabled in config.json, the Raid will be queued.
 /raid give <player> voucher * [category]
 /raid give <player> voucher random [category]
 /raid give <player> voucher <boss>
-/raid give <player> pokeball <pokeball> <amount>
+/raid give <player> pokeball global <pokeball> <amount>
+/raid give <player> pokeball category <category> <pokeball> <amount>
+/raid give <player> pokeball boss <boss> <pokeball> <amount>
 ```
 **Description:**  
 ```
-Gives specified player the specified item.
+Gives the specified player the specified item.
 A pass is used to join a raid that requires a pass.
 A voucher is used to start a raid.
 If raid pokeballs are enabled in config.json, a Raid Pokeball is used during the catch phase.
@@ -82,6 +89,24 @@ If raid pokeballs are enabled in config.json, a Raid Pokeball is used during the
 **Usage:**  `/raid skipphase <id>`  
 **Description:**  
 `Skips the current phase of the specified Raid.`
+
+## World
+**Permission:**  `novaraids.world`  
+**Usage:**  `/raid world`  
+**Description:**  
+`Shows the identifier of the world you're in, for use in the Locations config.`
+
+## Damage
+**Permission:**  `novaraids.damage`  
+**Usage:**  `/raid damage <id> <amount>`  
+**Description:**  
+`Forces damage to a boss, for testing purposes.`
+
+## Test Rewards
+**Permission:**  `novaraids.testrewards`  
+**Usage:**  `/raid testrewards <boss> <placement> <total-players>`  
+**Description:**  
+`Test rewards for a boss based on the specified placement and simulated total player count.`
 
 # Unimplemented Commands
 ## History

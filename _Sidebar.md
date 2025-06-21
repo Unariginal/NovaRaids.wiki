@@ -10,8 +10,12 @@
 ### ─ [Categories.json](https://github.com/Unariginal/NovaRaids/wiki/Categories.json)
 ### ─ [Schedules.json](https://github.com/Unariginal/NovaRaids/wiki/Schedules.json)
 ### ─ [Bossbars.json](https://github.com/Unariginal/NovaRaids/wiki/Bossbars.json)
-### ─ Bosses/  
-### └── <Category_ID>/  
-###   └── [Settings.json](https://github.com/Unariginal/NovaRaids/wiki/Settings.json)  
-###   └── Bosses/  
-###     └── [Your_Boss.json](https://github.com/Unariginal/NovaRaids/wiki/Your_Boss.json)  
+### ─ Bosses/<Category_ID>/[Settings.json](https://github.com/Unariginal/NovaRaids/wiki/Settings.json)
+### ─ Bosses/<Category_ID>/Bosses/[Your_Boss.json](https://github.com/Unariginal/NovaRaids/wiki/Your_Boss.json)
+### ─ Guis/[Boss_Contraband.json](https://github.com/Unariginal/NovaRaids/wiki/Boss_Contraband.json)
+### ─ Guis/[Category_Contraband.json](https://github.com/Unariginal/NovaRaids/wiki/Category_Contraband.json)
+### ─ Guis/[Global_Contraband.json](https://github.com/Unariginal/NovaRaids/wiki/Global_Contraband.json)
+### ─ Guis/[Raid_List.json](https://github.com/Unariginal/NovaRaids/wiki/Raid_List.json)
+### ─ Guis/[Raid_Pass.json](https://github.com/Unariginal/NovaRaids/wiki/Raid_Pass.json)
+### ─ Guis/[Raid_Queue.json](https://github.com/Unariginal/NovaRaids/wiki/Raid_Queue.json)
+### ─ Guis/[Raid_Voucher.json](https://github.com/Unariginal/NovaRaids/wiki/Raid_Voucher.json)

@@ -11,7 +11,7 @@
 ### ─ [Schedules.json](https://github.com/Unariginal/NovaRaids/wiki/Schedules.json)
 ### ─ [Bossbars.json](https://github.com/Unariginal/NovaRaids/wiki/Bossbars.json)
 ### ─ Bosses/  
-### └── <Category_ID>/
-###   └── [Settings.json](https://github.com/Unariginal/NovaRaids/wiki/Settings.json)
-###   └── Bosses/
-###     └── [Your_Boss.json](https://github.com/Unariginal/NovaRaids/wiki/Your_Boss.json)
+### └── <Category_ID>/  
+###   └── [Settings.json](https://github.com/Unariginal/NovaRaids/wiki/Settings.json)  
+###   └── Bosses/  
+###     └── [Your_Boss.json](https://github.com/Unariginal/NovaRaids/wiki/Your_Boss.json)  

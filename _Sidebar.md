@@ -5,7 +5,7 @@
 ### ─ [Config.json](https://github.com/Unariginal/NovaRaids/wiki/Config.json)
 ### ─ [Messages.json](https://github.com/Unariginal/NovaRaids/wiki/Messages.json)
 ### ─ [Locations.json](https://github.com/Unariginal/NovaRaids/wiki/Locations.json)
-### ─ [Rewards.json](https://github.com/Unariginal/NovaRaids/wiki/Rewards.json)
+### ─ [Reward_Presets.json](https://github.com/Unariginal/NovaRaids/wiki/Rewards.json)
 ### ─ [Reward_Pools.json](https://github.com/Unariginal/NovaRaids/wiki/Reward_Pools.json)
 ### ─ [Categories.json](https://github.com/Unariginal/NovaRaids/wiki/Categories.json)
 ### ─ [Bossbars.json](https://github.com/Unariginal/NovaRaids/wiki/Bossbars.json)

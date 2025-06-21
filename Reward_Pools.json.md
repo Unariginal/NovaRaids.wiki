@@ -9,16 +9,30 @@
     },
     "rewards": [
       {
-        "reward": "item_reward_example",
-        "weight": 25.0
+        "weight": 25.0,
+        "reward": {
+          "type": "item",
+          "item": "minecraft:dirt",
+          "data": {},
+          "count": {
+            "min": 1,
+            "max": 16
+          }
+        }
       },
       {
-        "reward": "command_reward_example",
-        "weight": 50.0
+        "weight": 50.0,
+        "reward": {
+          "type": "command",
+          "commands": [
+            "say Command 1: %player% won the reward!",
+            "say Command 2: Idk just for fun"
+          ]
+        }
       },
       {
-        "reward": "pokemon_reward_example",
-        "weight": 5.0
+        "weight": 5.0,
+        "reward_preset": "pokemon_reward_example"
       }
     ]
   },
@@ -30,8 +44,12 @@
     },
     "rewards": [
       {
-        "reward": "pokemon_reward_example",
-        "weight": 5.0
+        "weight": 5.0,
+        "reward_preset": "pokemon_reward_example"
+      },
+      {
+        "weight": 2.0,
+        "reward_preset": "command_reward_example"
       }
     ]
   }

@@ -32,7 +32,8 @@
     "warning_banned_held_item": "%prefix% %banned.held_item% is banned from raids!",
     "warning_banned_bag_item": "%prefix% %banned.bag_item% is banned from raids!",
     "warning_max_players": "%prefix% This raid is full!",
-    "warning_level_cap": "%prefix% Your pokemon must be above level %boss.level_cap%!",
+    "warning_minimum_level": "%prefix% Your pokemon must be above level %boss.minimum_level%!",
+    "warning_maximum_level": "%prefix% Your pokemon must be below level %boss.maximum_level%!",
 
     "warning_cooldown": "%prefix% You're on cooldown!",
     "warning_battle_during_raid": "%prefix% You can't battle wild pokemon during a raid!",
@@ -49,10 +50,17 @@
 
     "reload_command": "%prefix% Reloaded!",
     "raid_stopped": "%prefix% You've stopped the raid against %boss.form% %boss.species%!",
-
-    "raid_list_gui_title": "Active Raids",
-    "raid_queue_gui_title": "Queued Raids",
-    "contraband_gui_title": "Raid Contraband",
+    "give_command_invalid_category": "%prefix% Category %category% does not exist!",
+    "give_command_invalid_pokeball": "%prefix% Pokeball %pokeball% does not exist!",
+    "give_command_invalid_boss": "%prefix% Boss %boss% does not exist!",
+    "give_command_failed_to_give": "%prefix% Failed to give the item!",
+    "give_command_received_item": "%prefix% You received %amount% raid %raid_item%!",
+    "give_command_feedback": "%prefix% Successfully gave %target% %amount% raid %raid_item%",
+    "checkbanned_command_no_banned_pokemon": "%prefix% There are no banned pokemon!",
+    "checkbanned_command_no_banned_moves": "%prefix% There are no banned moves!",
+    "checkbanned_command_no_banned_abilities": "%prefix% There are no banned abilities!",
+    "checkbanned_command_no_banned_held_items": "%prefix% There are no banned held items!",
+    "checkbanned_command_no_banned_bag_items": "%prefix% There are no banned bag items!",
 
     "leaderboard_message_header": "------- Raid Results -------",
     "leaderboard_message_item": " - [%raid.player.place%] %raid.player% : %raid.player.damage% damage",
@@ -64,8 +72,11 @@
     "webhook_username": "Raid Alert!",
     "webhook_avatar_url": "https://cdn.modrinth.com/data/MdwFAVRL/e54083a07bcd9436d1f8d2879b0d821a54588b9e.png",
     "role_ping": "<@&role_id_here>",
+    "webhook_update_rate_seconds": 15,
+    "delete_if_no_fight_phase": true,
     "raid_start": {
-      "embed_title": "%boss.form% %boss.species% Raid Has Started",
+      "enabled": true,
+      "embed_title": "%boss.name% Raid Has Started",
       "fields": [
         {
           "inline": false,
@@ -74,10 +85,56 @@
         }
       ]
     },
+    "raid_running": {
+      "enabled": true,
+      "embed_title": "%boss.name% Raid In Progress!",
+      "fields": [
+        {
+          "inline": false,
+          "name": "Current Health",
+          "value": "%boss.currenthp%/%boss.maxhp% HP"
+        },
+        {
+          "inline": false,
+          "name": "Current Leaderboard",
+          "value": "",
+          "insert_leaderboard_after": true
+        }
+      ],
+      "leaderboard_field_layout": {
+        "inline": false,
+        "name": "%raid.player.place%. %raid.player%:",
+        "value": "%raid.player.damage% damage"
+      }
+    },
     "raid_end": {
-      "embed_title": "%boss.form% %boss.species% Raid Has Ended",
-      "fields": [],
-      "show_leaderboard": true
+      "enabled": true,
+      "embed_title": "%boss.name% Raid Has Ended",
+      "fields": [
+        {
+          "inline": false,
+          "name": "------- Raid Results -------",
+          "value": "",
+          "insert_leaderboard_after": true
+        }
+      ],
+      "leaderboard_field_layout": {
+        "inline": false,
+        "name": "%raid.player.place%. %raid.player%:",
+        "value": "%raid.player.damage% damage"
+      }
+    },
+    "raid_failed": {
+      "enabled": true,
+      "embed_title": "Failed To Defeat %boss.name%!",
+      "fields": [
+        {
+          "inline": false,
+          "name": "Dealt %raid.total_damage%/%boss.maxhp% damage!",
+          "value": "",
+          "insert_leaderboard_after": false
+        }
+      ]
     }
   }
 }

@@ -7,11 +7,15 @@
     "run_raids_with_no_players": false,
     "hide_other_catch_encounters": true,
     "hide_other_players_in_raid": false,
-    "hide_other_pokemon_in_raid": false,
+    "hide_other_pokemon_in_raid": true,
+    "bosses_have_infinite_pp": true,
+    "allow_experience_gain": true,
+    "automatic_battles": true,
+    "automatic_battle_delay_seconds": 2,
     "global_contraband": {
       "banned_pokemon": ["weedle", "caterpie"],
       "banned_moves": ["tackle", "bite"],
-      "banned_abilities": ["wonderguard", "healer"],
+      "banned_abilities": ["healer", "wonderguard"],
       "banned_held_items": ["cobblemon:leftovers"],
       "banned_bag_items": ["cobblemon:revive"]
     }
@@ -19,22 +23,29 @@
   "item_settings": {
     "voucher_settings": {
       "vouchers_enabled": true,
+      "join_raid_after_voucher_use": true,
       "default_voucher": {
         "voucher_item": "minecraft:feather",
         "voucher_name": "<aqua>Raid Voucher",
-        "voucher_lore": ["<gray>Use to start a raid!"],
+        "voucher_lore": [
+          "<gray>Use to start a raid!"
+        ],
         "voucher_data": {}
       },
       "global_choice_voucher": {
         "voucher_item": "minecraft:feather",
-        "voucher_name": "",
-        "voucher_lore": [],
+        "voucher_name": "<aqua>Raid Voucher",
+        "voucher_lore": [
+          "<gray>Use to start a raid!"
+        ],
         "voucher_data": {}
       },
       "global_random_voucher": {
         "voucher_item": "minecraft:feather",
-        "voucher_name": "",
-        "voucher_lore": [],
+        "voucher_name": "<aqua>Raid Voucher",
+        "voucher_lore": [
+          "<gray>Use to start a raid!"
+        ],
         "voucher_data": {}
       }
     },
@@ -43,35 +54,46 @@
       "default_pass": {
         "pass_item": "minecraft:paper",
         "pass_name": "<light_purple>Raid Pass",
-        "pass_lore": ["<gray>Use to join a raid!"],
+        "pass_lore": [
+          "<gray>Use to join a raid!"
+        ],
         "pass_data": {}
       },
       "global_pass": {
         "pass_item": "minecraft:paper",
-        "pass_name": "",
-        "pass_lore": [],
+        "pass_name": "<light_purple>Raid Pass",
+        "pass_lore": [
+          "<gray>Use to join a raid!"
+        ],
         "pass_data": {}
       }
     },
     "raid_ball_settings": {
       "raid_balls_enabled": true,
+      "player_linked_raid_balls": true,
       "raid_balls": {
         "premier": {
           "pokeball": "cobblemon:premier_ball",
           "pokeball_name": "<red>Raid Pokeball",
-          "pokeball_lore": ["<gray>Use this to try and capture raid bosses!"],
+          "pokeball_lore": [
+            "<gray>Use this to try and capture raid bosses!"
+          ],
           "pokeball_data": {}
         },
         "ultra": {
           "pokeball": "cobblemon:ultra_ball",
           "pokeball_name": "<red>Raid Pokeball",
-          "pokeball_lore": ["<gray>Use this to try and capture raid bosses!"],
+          "pokeball_lore": [
+            "<gray>Use this to try and capture raid bosses!"
+          ],
           "pokeball_data": {}
         },
         "master": {
           "pokeball": "cobblemon:master_ball",
           "pokeball_name": "<red>Raid Pokeball",
-          "pokeball_lore": ["<gray>Use this to try and capture raid bosses!"],
+          "pokeball_lore": [
+            "<gray>Use this to try and capture raid bosses!"
+          ],
           "pokeball_data": {}
         }
       }
@@ -80,7 +102,7 @@
 }
 ```
 
-## Config Sections
+## Config Sections **(NOT UP TO DATE)**
 - "debug": `boolean`  
 `Displays additional debug information in the console.`
 

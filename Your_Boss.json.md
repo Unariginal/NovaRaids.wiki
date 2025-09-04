@@ -7,9 +7,13 @@
   "pokemon_details": {
     "species": "eevee",
     "level": 50,
-    "form": "normal",
-    "features": "",
-    "ability": [
+    "features": [
+      {
+        "feature": "",
+        "weight": 1.0
+      }
+    ],
+    "abilities": [
       {
         "ability": "adaptability",
         "weight": 4.5
@@ -19,23 +23,23 @@
         "weight": 13.0
       }
     ],
-    "nature": [
-      {
-        "nature": "jolly",
-        "weight": 1.2
-      },
+    "natures": [
       {
         "nature": "calm",
         "weight": 5.0
+      },
+      {
+        "nature": "jolly",
+        "weight": 1.2
       }
     ],
-    "gender": [
+    "genders": [
       {
-        "gender": "female",
+        "gender": "FEMALE",
         "weight": 12.5
       },
       {
-        "gender": "male",
+        "gender": "MALE",
         "weight": 87.5
       }
     ],
@@ -43,7 +47,13 @@
     "scale": 5.0,
     "held_item": "cobblemon:leftovers",
     "held_item_data": {},
-    "moves": ["bite", "tackle", "endure", "doubleedge"],
+    "moves": [
+      "bite",
+      "tackle",
+      "endure",
+      "doubleedge"
+    ],
+    "friendship": 50,
     "ivs": {
       "hp": 31,
       "atk": 31,
@@ -66,13 +76,10 @@
     "base_health": 1000,
     "health_increase_per_player": 500,
     "apply_glowing": true,
+    "ai_skill_level": 3,
     "locations": [
       {
         "location": "example_location",
-        "weight": 50.0
-      },
-      {
-        "location": "another_example_location",
         "weight": 50.0
       }
     ]
@@ -96,13 +103,17 @@
       "eevee_premier": {
         "pokeball": "cobblemon:premier_ball",
         "pokeball_name": "<red>Eevee Premier Raid Pokeball",
-        "pokeball_lore": ["<gray>Use this to try and catch %boss%!"],
+        "pokeball_lore": [
+          "<gray>Use this to try and catch %boss%!"
+        ],
         "pokeball_data": {}
       },
       "eevee_ultra": {
         "pokeball": "cobblemon:ultra_ball",
         "pokeball_name": "<red>Eevee Ultra Raid Pokeball",
-        "pokeball_lore": ["<gray>Use this to try and catch %boss%!"],
+        "pokeball_lore": [
+          "<gray>Use this to try and catch %boss%!"
+        ],
         "pokeball_data": {}
       }
     }
@@ -129,6 +140,7 @@
       "pre_catch": "pre_catch_phase_example",
       "catch": "catch_phase_example"
     },
+    "override_category_distribution": false,
     "reward_distribution": [
       {
         "places": [
@@ -136,7 +148,7 @@
             "place": "1",
             "require_damage": true,
             "allow_other_rewards": false,
-            "override_category_rewards": true
+            "override_category_placement": true
           }
         ],
         "rewards": {
@@ -146,10 +158,6 @@
             "max": 5
           },
           "reward_pools": [
-            {
-              "weight": 10.0,
-              "pool_preset": "pool_example_2"
-            },
             {
               "weight": 5.0,
               "pool": {
@@ -180,10 +188,6 @@
                         "say Command 2: Idk just for fun"
                       ]
                     }
-                  },
-                  {
-                    "weight": 5.0,
-                    "reward_preset": "pokemon_reward_example"
                   }
                 ]
               }
@@ -194,9 +198,9 @@
     ]
   },
   "catch_settings": {
-    "species_override": "",
+    "species_override": "eevee",
     "level_override": 1,
-    "form_override": "",
+    "keep_features": false,
     "features_override": "",
     "keep_scale": false,
     "keep_held_item": false,
@@ -206,6 +210,7 @@
     "randomize_nature": true,
     "randomize_ability": true,
     "reset_moves": true,
+    "friendship_override": 50,
     "places": [
       {
         "place": "participating",
@@ -218,7 +223,7 @@
 }
 ```
 
-## Config Sections  
+## Config Sections **(NOT UP TO DATE)** 
 - "boss_id": `string`  
 `The ID of the boss, used in commands and such.`
 - "global_weight": `double`  

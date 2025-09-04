@@ -3,8 +3,8 @@
 Raids can be started in 4 different ways!  
 1. `/raid start` *(See [Commands](https://github.com/Unariginal/NovaRaids/wiki/Commands))*
 2. Vouchers *(Given with `/raid give`)*  
-3. Set Times *(See [Categories.json](https://github.com/Unariginal/NovaRaids/wiki/Categories.json))*
-4. Random Intervals *(See [Categories.json](https://github.com/Unariginal/NovaRaids/wiki/Categories.json))*
+3. Set Times *(See [Schedules.json](https://github.com/Unariginal/NovaRaids/wiki/Schedules.json))*
+4. Random Intervals *(See [Schedules.json](https://github.com/Unariginal/NovaRaids/wiki/Schedules.json))*
 
 Behind the scenes, when a raid is started, it will randomly select a location from the set locations in [Your Boss Json](https://github.com/Unariginal/NovaRaids/wiki/Your_Boss.json). If a location has an active raid at it, that location will be skipped in the selection process.
 
